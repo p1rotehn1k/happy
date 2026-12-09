@@ -1,19 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
-    />
-    <link rel="stylesheet" href="style.css">
-    <title>Новогодний таймер</title>
-    <!-- Подключаем официальный скрипт Telegram -->
-    <script src="https://telegram.org/js/telegram-web-app.js"></script>
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <div id="timer">Загрузка…</div>
-    <button id="gift-button">🎁 Открыть поздравление</button>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Новогодний таймер</title>
+  
+  <!-- Скрипт Telegram -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  
+  <!-- Подключение стилей -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Гирлянда -->
+  <div class="garland" aria-hidden="true"></div>
+
+  <!-- Снег -->
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <!-- Карточка таймера -->
+  <main class="screen">
+    <h1 class="title">До Нового года осталось</h1>
+
+    <div id="timer" class="timer" aria-live="polite">
+      <!-- Сюда JS будет выводить цифры -->
+      <div class="unit"><span class="value">--</span><span class="label">дней</span></div>
+      <div class="unit"><span class="value">--</span><span class="label">часов</span></div>
+      <div class="unit"><span class="value">--</span><span class="label">минут</span></div>
+      <div class="unit"><span class="value">--</span><span class="label">секунд</span></div>
+    </div>
+
+    <button id="gift-button" class="gift-button">🎁 Открыть поздравление</button>
+  </main>
+
+  <!-- Подключение логики -->
+</body>
 </html>
